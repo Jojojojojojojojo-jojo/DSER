@@ -1,0 +1,2 @@
+dataset,product,normal_fit,calibration,masks_per_task,draws,normal_queries,defective_queries,queries
+ksdd2,kolektorsdd2,16,8,4,2,894,110,1004

@@ -1,0 +1,10 @@
+dataset,product,panel,baseline,defective_queries,dice_delta_pp
+ksdd2,kolektorsdd2,primary_A,HC,110,-0.7114817543583032
+ksdd2,kolektorsdd2,primary_A,RMA-U,110,0.35394665872978587
+ksdd2,kolektorsdd2,primary_A,ProbabilitySum,110,0.07077100940217702
+ksdd2,kolektorsdd2,replicate_B,HC,110,10.655894855723105
+ksdd2,kolektorsdd2,replicate_B,RMA-U,110,0.694241165653288
+ksdd2,kolektorsdd2,replicate_B,ProbabilitySum,110,1.084207662301808
+ksdd2,kolektorsdd2,mean_AB,HC,110,4.972206550682401
+ksdd2,kolektorsdd2,mean_AB,RMA-U,110,0.5240939121915374
+ksdd2,kolektorsdd2,mean_AB,ProbabilitySum,110,0.5774893358519929
