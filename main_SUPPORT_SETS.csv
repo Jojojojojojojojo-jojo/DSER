@@ -1,0 +1,595 @@
+dataset,product,budget,draw,seed,support,panel
+mvtec,cable,4,A,43,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png"", ""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png""]",original
+mvtec,cable,4,B,43,"[""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png"", ""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",original
+mvtec,cable,8,joint,43,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png"", ""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png"", ""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png"", ""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",original
+mvtec,cable,4,A,42,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png"", ""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png""]",original
+mvtec,cable,4,B,42,"[""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png"", ""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",original
+mvtec,cable,8,joint,42,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png"", ""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png"", ""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png"", ""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",original
+mvtec,cable,4,A,44,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png"", ""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png""]",original
+mvtec,cable,4,B,44,"[""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png"", ""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",original
+mvtec,cable,8,joint,44,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png"", ""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png"", ""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png"", ""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",original
+mvtec,cable,1,A,43,"[""cable/test/cable_swap/003.png""]",original
+mvtec,cable,1,A,42,"[""cable/test/cable_swap/003.png""]",original
+mvtec,cable,1,A,44,"[""cable/test/cable_swap/003.png""]",original
+mvtec,cable,1,B,43,"[""cable/test/cut_inner_insulation/006.png""]",original
+mvtec,cable,1,B,42,"[""cable/test/cut_inner_insulation/006.png""]",original
+mvtec,cable,1,B,44,"[""cable/test/cut_inner_insulation/006.png""]",original
+mvtec,cable,2,A,43,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png""]",original
+mvtec,cable,2,A,42,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png""]",original
+mvtec,cable,2,A,44,"[""cable/test/cable_swap/003.png"", ""cable/test/missing_cable/009.png""]",original
+mvtec,cable,2,B,43,"[""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png""]",original
+mvtec,cable,2,B,42,"[""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png""]",original
+mvtec,cable,2,B,44,"[""cable/test/cut_inner_insulation/006.png"", ""cable/test/poke_insulation/004.png""]",original
+mvtec,cable,1,tailA,43,"[""cable/test/cut_inner_insulation/004.png""]",additional
+mvtec,cable,1,tailA,42,"[""cable/test/cut_inner_insulation/004.png""]",additional
+mvtec,cable,1,tailA,44,"[""cable/test/cut_inner_insulation/004.png""]",additional
+mvtec,cable,2,tailA,43,"[""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png""]",additional
+mvtec,cable,2,tailA,42,"[""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png""]",additional
+mvtec,cable,2,tailA,44,"[""cable/test/cut_inner_insulation/004.png"", ""cable/test/cable_swap/001.png""]",additional
+mvtec,cable,1,tailB,43,"[""cable/test/missing_cable/011.png""]",additional
+mvtec,cable,1,tailB,42,"[""cable/test/missing_cable/011.png""]",additional
+mvtec,cable,1,tailB,44,"[""cable/test/missing_cable/011.png""]",additional
+mvtec,cable,2,tailB,43,"[""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",additional
+mvtec,cable,2,tailB,42,"[""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",additional
+mvtec,cable,2,tailB,44,"[""cable/test/missing_cable/011.png"", ""cable/test/combined/003.png""]",additional
+mvtec,screw,4,A,43,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png"", ""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png""]",original
+mvtec,screw,4,B,43,"[""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png"", ""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",original
+mvtec,screw,8,joint,43,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png"", ""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png"", ""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png"", ""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",original
+mvtec,screw,4,A,42,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png"", ""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png""]",original
+mvtec,screw,4,B,42,"[""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png"", ""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",original
+mvtec,screw,8,joint,42,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png"", ""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png"", ""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png"", ""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",original
+mvtec,screw,4,A,44,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png"", ""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png""]",original
+mvtec,screw,4,B,44,"[""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png"", ""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",original
+mvtec,screw,8,joint,44,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png"", ""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png"", ""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png"", ""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",original
+mvtec,screw,1,A,43,"[""screw/test/thread_top/007.png""]",original
+mvtec,screw,1,A,42,"[""screw/test/thread_top/007.png""]",original
+mvtec,screw,1,A,44,"[""screw/test/thread_top/007.png""]",original
+mvtec,screw,1,B,43,"[""screw/test/thread_side/022.png""]",original
+mvtec,screw,1,B,42,"[""screw/test/thread_side/022.png""]",original
+mvtec,screw,1,B,44,"[""screw/test/thread_side/022.png""]",original
+mvtec,screw,2,A,43,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png""]",original
+mvtec,screw,2,A,42,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png""]",original
+mvtec,screw,2,A,44,"[""screw/test/thread_top/007.png"", ""screw/test/scratch_head/007.png""]",original
+mvtec,screw,2,B,43,"[""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png""]",original
+mvtec,screw,2,B,42,"[""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png""]",original
+mvtec,screw,2,B,44,"[""screw/test/thread_side/022.png"", ""screw/test/scratch_neck/007.png""]",original
+mvtec,screw,1,tailA,43,"[""screw/test/thread_side/020.png""]",additional
+mvtec,screw,1,tailA,42,"[""screw/test/thread_side/020.png""]",additional
+mvtec,screw,1,tailA,44,"[""screw/test/thread_side/020.png""]",additional
+mvtec,screw,2,tailA,43,"[""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png""]",additional
+mvtec,screw,2,tailA,42,"[""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png""]",additional
+mvtec,screw,2,tailA,44,"[""screw/test/thread_side/020.png"", ""screw/test/manipulated_front/016.png""]",additional
+mvtec,screw,1,tailB,43,"[""screw/test/thread_top/001.png""]",additional
+mvtec,screw,1,tailB,42,"[""screw/test/thread_top/001.png""]",additional
+mvtec,screw,1,tailB,44,"[""screw/test/thread_top/001.png""]",additional
+mvtec,screw,2,tailB,43,"[""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",additional
+mvtec,screw,2,tailB,42,"[""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",additional
+mvtec,screw,2,tailB,44,"[""screw/test/thread_top/001.png"", ""screw/test/scratch_neck/014.png""]",additional
+mvtec,capsule,4,A,43,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png"", ""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png""]",original
+mvtec,capsule,4,B,43,"[""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png"", ""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",original
+mvtec,capsule,8,joint,43,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png"", ""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png"", ""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png"", ""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",original
+mvtec,capsule,4,A,42,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png"", ""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png""]",original
+mvtec,capsule,4,B,42,"[""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png"", ""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",original
+mvtec,capsule,8,joint,42,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png"", ""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png"", ""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png"", ""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",original
+mvtec,capsule,4,A,44,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png"", ""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png""]",original
+mvtec,capsule,4,B,44,"[""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png"", ""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",original
+mvtec,capsule,8,joint,44,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png"", ""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png"", ""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png"", ""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",original
+mvtec,capsule,1,A,43,"[""capsule/test/faulty_imprint/003.png""]",original
+mvtec,capsule,1,A,42,"[""capsule/test/faulty_imprint/003.png""]",original
+mvtec,capsule,1,A,44,"[""capsule/test/faulty_imprint/003.png""]",original
+mvtec,capsule,1,B,43,"[""capsule/test/crack/002.png""]",original
+mvtec,capsule,1,B,42,"[""capsule/test/crack/002.png""]",original
+mvtec,capsule,1,B,44,"[""capsule/test/crack/002.png""]",original
+mvtec,capsule,2,A,43,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png""]",original
+mvtec,capsule,2,A,42,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png""]",original
+mvtec,capsule,2,A,44,"[""capsule/test/faulty_imprint/003.png"", ""capsule/test/crack/014.png""]",original
+mvtec,capsule,2,B,43,"[""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png""]",original
+mvtec,capsule,2,B,42,"[""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png""]",original
+mvtec,capsule,2,B,44,"[""capsule/test/crack/002.png"", ""capsule/test/faulty_imprint/007.png""]",original
+mvtec,capsule,1,tailA,43,"[""capsule/test/scratch/019.png""]",additional
+mvtec,capsule,1,tailA,42,"[""capsule/test/scratch/019.png""]",additional
+mvtec,capsule,1,tailA,44,"[""capsule/test/scratch/019.png""]",additional
+mvtec,capsule,2,tailA,43,"[""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png""]",additional
+mvtec,capsule,2,tailA,42,"[""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png""]",additional
+mvtec,capsule,2,tailA,44,"[""capsule/test/scratch/019.png"", ""capsule/test/poke/014.png""]",additional
+mvtec,capsule,1,tailB,43,"[""capsule/test/poke/008.png""]",additional
+mvtec,capsule,1,tailB,42,"[""capsule/test/poke/008.png""]",additional
+mvtec,capsule,1,tailB,44,"[""capsule/test/poke/008.png""]",additional
+mvtec,capsule,2,tailB,43,"[""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",additional
+mvtec,capsule,2,tailB,42,"[""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",additional
+mvtec,capsule,2,tailB,44,"[""capsule/test/poke/008.png"", ""capsule/test/squeeze/018.png""]",additional
+mvtec,hazelnut,4,A,43,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png"", ""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png""]",original
+mvtec,hazelnut,4,B,43,"[""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png"", ""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",original
+mvtec,hazelnut,8,joint,43,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png"", ""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png"", ""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png"", ""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",original
+mvtec,hazelnut,4,A,42,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png"", ""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png""]",original
+mvtec,hazelnut,4,B,42,"[""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png"", ""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",original
+mvtec,hazelnut,8,joint,42,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png"", ""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png"", ""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png"", ""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",original
+mvtec,hazelnut,4,A,44,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png"", ""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png""]",original
+mvtec,hazelnut,4,B,44,"[""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png"", ""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",original
+mvtec,hazelnut,8,joint,44,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png"", ""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png"", ""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png"", ""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",original
+mvtec,hazelnut,1,A,43,"[""hazelnut/test/crack/007.png""]",original
+mvtec,hazelnut,1,A,42,"[""hazelnut/test/crack/007.png""]",original
+mvtec,hazelnut,1,A,44,"[""hazelnut/test/crack/007.png""]",original
+mvtec,hazelnut,1,B,43,"[""hazelnut/test/print/004.png""]",original
+mvtec,hazelnut,1,B,42,"[""hazelnut/test/print/004.png""]",original
+mvtec,hazelnut,1,B,44,"[""hazelnut/test/print/004.png""]",original
+mvtec,hazelnut,2,A,43,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png""]",original
+mvtec,hazelnut,2,A,42,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png""]",original
+mvtec,hazelnut,2,A,44,"[""hazelnut/test/crack/007.png"", ""hazelnut/test/hole/000.png""]",original
+mvtec,hazelnut,2,B,43,"[""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png""]",original
+mvtec,hazelnut,2,B,42,"[""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png""]",original
+mvtec,hazelnut,2,B,44,"[""hazelnut/test/print/004.png"", ""hazelnut/test/crack/017.png""]",original
+mvtec,hazelnut,1,tailA,43,"[""hazelnut/test/hole/013.png""]",additional
+mvtec,hazelnut,1,tailA,42,"[""hazelnut/test/hole/013.png""]",additional
+mvtec,hazelnut,1,tailA,44,"[""hazelnut/test/hole/013.png""]",additional
+mvtec,hazelnut,2,tailA,43,"[""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png""]",additional
+mvtec,hazelnut,2,tailA,42,"[""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png""]",additional
+mvtec,hazelnut,2,tailA,44,"[""hazelnut/test/hole/013.png"", ""hazelnut/test/cut/011.png""]",additional
+mvtec,hazelnut,1,tailB,43,"[""hazelnut/test/cut/009.png""]",additional
+mvtec,hazelnut,1,tailB,42,"[""hazelnut/test/cut/009.png""]",additional
+mvtec,hazelnut,1,tailB,44,"[""hazelnut/test/cut/009.png""]",additional
+mvtec,hazelnut,2,tailB,43,"[""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",additional
+mvtec,hazelnut,2,tailB,42,"[""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",additional
+mvtec,hazelnut,2,tailB,44,"[""hazelnut/test/cut/009.png"", ""hazelnut/test/print/011.png""]",additional
+visa,capsules,4,42,43,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG"", ""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG""]",original
+visa,capsules,4,43,43,"[""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG"", ""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",original
+visa,capsules,8,joint,43,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG"", ""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG"", ""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG"", ""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",original
+visa,capsules,4,42,42,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG"", ""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG""]",original
+visa,capsules,4,43,42,"[""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG"", ""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",original
+visa,capsules,8,joint,42,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG"", ""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG"", ""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG"", ""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",original
+visa,capsules,4,42,44,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG"", ""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG""]",original
+visa,capsules,4,43,44,"[""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG"", ""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",original
+visa,capsules,8,joint,44,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG"", ""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG"", ""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG"", ""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",original
+visa,capsules,1,42,43,"[""capsules/Data/Images/Anomaly/020.JPG""]",original
+visa,capsules,1,42,42,"[""capsules/Data/Images/Anomaly/020.JPG""]",original
+visa,capsules,1,42,44,"[""capsules/Data/Images/Anomaly/020.JPG""]",original
+visa,capsules,1,43,43,"[""capsules/Data/Images/Anomaly/078.JPG""]",original
+visa,capsules,1,43,42,"[""capsules/Data/Images/Anomaly/078.JPG""]",original
+visa,capsules,1,43,44,"[""capsules/Data/Images/Anomaly/078.JPG""]",original
+visa,capsules,2,42,43,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG""]",original
+visa,capsules,2,42,42,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG""]",original
+visa,capsules,2,42,44,"[""capsules/Data/Images/Anomaly/020.JPG"", ""capsules/Data/Images/Anomaly/090.JPG""]",original
+visa,capsules,2,43,43,"[""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG""]",original
+visa,capsules,2,43,42,"[""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG""]",original
+visa,capsules,2,43,44,"[""capsules/Data/Images/Anomaly/078.JPG"", ""capsules/Data/Images/Anomaly/071.JPG""]",original
+visa,capsules,1,tail42,43,"[""capsules/Data/Images/Anomaly/037.JPG""]",additional
+visa,capsules,1,tail42,42,"[""capsules/Data/Images/Anomaly/037.JPG""]",additional
+visa,capsules,1,tail42,44,"[""capsules/Data/Images/Anomaly/037.JPG""]",additional
+visa,capsules,2,tail42,43,"[""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG""]",additional
+visa,capsules,2,tail42,42,"[""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG""]",additional
+visa,capsules,2,tail42,44,"[""capsules/Data/Images/Anomaly/037.JPG"", ""capsules/Data/Images/Anomaly/021.JPG""]",additional
+visa,capsules,1,tail43,43,"[""capsules/Data/Images/Anomaly/039.JPG""]",additional
+visa,capsules,1,tail43,42,"[""capsules/Data/Images/Anomaly/039.JPG""]",additional
+visa,capsules,1,tail43,44,"[""capsules/Data/Images/Anomaly/039.JPG""]",additional
+visa,capsules,2,tail43,43,"[""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",additional
+visa,capsules,2,tail43,42,"[""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",additional
+visa,capsules,2,tail43,44,"[""capsules/Data/Images/Anomaly/039.JPG"", ""capsules/Data/Images/Anomaly/052.JPG""]",additional
+visa,fryum,4,42,43,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG"", ""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG""]",original
+visa,fryum,4,43,43,"[""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG"", ""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",original
+visa,fryum,8,joint,43,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG"", ""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG"", ""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG"", ""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",original
+visa,fryum,4,42,42,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG"", ""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG""]",original
+visa,fryum,4,43,42,"[""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG"", ""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",original
+visa,fryum,8,joint,42,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG"", ""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG"", ""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG"", ""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",original
+visa,fryum,4,42,44,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG"", ""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG""]",original
+visa,fryum,4,43,44,"[""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG"", ""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",original
+visa,fryum,8,joint,44,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG"", ""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG"", ""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG"", ""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",original
+visa,fryum,1,42,43,"[""fryum/Data/Images/Anomaly/088.JPG""]",original
+visa,fryum,1,42,42,"[""fryum/Data/Images/Anomaly/088.JPG""]",original
+visa,fryum,1,42,44,"[""fryum/Data/Images/Anomaly/088.JPG""]",original
+visa,fryum,1,43,43,"[""fryum/Data/Images/Anomaly/095.JPG""]",original
+visa,fryum,1,43,42,"[""fryum/Data/Images/Anomaly/095.JPG""]",original
+visa,fryum,1,43,44,"[""fryum/Data/Images/Anomaly/095.JPG""]",original
+visa,fryum,2,42,43,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG""]",original
+visa,fryum,2,42,42,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG""]",original
+visa,fryum,2,42,44,"[""fryum/Data/Images/Anomaly/088.JPG"", ""fryum/Data/Images/Anomaly/044.JPG""]",original
+visa,fryum,2,43,43,"[""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG""]",original
+visa,fryum,2,43,42,"[""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG""]",original
+visa,fryum,2,43,44,"[""fryum/Data/Images/Anomaly/095.JPG"", ""fryum/Data/Images/Anomaly/061.JPG""]",original
+visa,fryum,1,tail42,43,"[""fryum/Data/Images/Anomaly/041.JPG""]",additional
+visa,fryum,1,tail42,42,"[""fryum/Data/Images/Anomaly/041.JPG""]",additional
+visa,fryum,1,tail42,44,"[""fryum/Data/Images/Anomaly/041.JPG""]",additional
+visa,fryum,2,tail42,43,"[""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG""]",additional
+visa,fryum,2,tail42,42,"[""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG""]",additional
+visa,fryum,2,tail42,44,"[""fryum/Data/Images/Anomaly/041.JPG"", ""fryum/Data/Images/Anomaly/047.JPG""]",additional
+visa,fryum,1,tail43,43,"[""fryum/Data/Images/Anomaly/051.JPG""]",additional
+visa,fryum,1,tail43,42,"[""fryum/Data/Images/Anomaly/051.JPG""]",additional
+visa,fryum,1,tail43,44,"[""fryum/Data/Images/Anomaly/051.JPG""]",additional
+visa,fryum,2,tail43,43,"[""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",additional
+visa,fryum,2,tail43,42,"[""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",additional
+visa,fryum,2,tail43,44,"[""fryum/Data/Images/Anomaly/051.JPG"", ""fryum/Data/Images/Anomaly/064.JPG""]",additional
+visa,pcb2,4,42,43,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG"", ""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG""]",original
+visa,pcb2,4,43,43,"[""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG"", ""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",original
+visa,pcb2,8,joint,43,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG"", ""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG"", ""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG"", ""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",original
+visa,pcb2,4,42,42,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG"", ""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG""]",original
+visa,pcb2,4,43,42,"[""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG"", ""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",original
+visa,pcb2,8,joint,42,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG"", ""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG"", ""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG"", ""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",original
+visa,pcb2,4,42,44,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG"", ""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG""]",original
+visa,pcb2,4,43,44,"[""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG"", ""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",original
+visa,pcb2,8,joint,44,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG"", ""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG"", ""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG"", ""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",original
+visa,pcb2,1,42,43,"[""pcb2/Data/Images/Anomaly/070.JPG""]",original
+visa,pcb2,1,42,42,"[""pcb2/Data/Images/Anomaly/070.JPG""]",original
+visa,pcb2,1,42,44,"[""pcb2/Data/Images/Anomaly/070.JPG""]",original
+visa,pcb2,1,43,43,"[""pcb2/Data/Images/Anomaly/059.JPG""]",original
+visa,pcb2,1,43,42,"[""pcb2/Data/Images/Anomaly/059.JPG""]",original
+visa,pcb2,1,43,44,"[""pcb2/Data/Images/Anomaly/059.JPG""]",original
+visa,pcb2,2,42,43,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG""]",original
+visa,pcb2,2,42,42,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG""]",original
+visa,pcb2,2,42,44,"[""pcb2/Data/Images/Anomaly/070.JPG"", ""pcb2/Data/Images/Anomaly/018.JPG""]",original
+visa,pcb2,2,43,43,"[""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG""]",original
+visa,pcb2,2,43,42,"[""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG""]",original
+visa,pcb2,2,43,44,"[""pcb2/Data/Images/Anomaly/059.JPG"", ""pcb2/Data/Images/Anomaly/065.JPG""]",original
+visa,pcb2,1,tail42,43,"[""pcb2/Data/Images/Anomaly/079.JPG""]",additional
+visa,pcb2,1,tail42,42,"[""pcb2/Data/Images/Anomaly/079.JPG""]",additional
+visa,pcb2,1,tail42,44,"[""pcb2/Data/Images/Anomaly/079.JPG""]",additional
+visa,pcb2,2,tail42,43,"[""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG""]",additional
+visa,pcb2,2,tail42,42,"[""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG""]",additional
+visa,pcb2,2,tail42,44,"[""pcb2/Data/Images/Anomaly/079.JPG"", ""pcb2/Data/Images/Anomaly/068.JPG""]",additional
+visa,pcb2,1,tail43,43,"[""pcb2/Data/Images/Anomaly/041.JPG""]",additional
+visa,pcb2,1,tail43,42,"[""pcb2/Data/Images/Anomaly/041.JPG""]",additional
+visa,pcb2,1,tail43,44,"[""pcb2/Data/Images/Anomaly/041.JPG""]",additional
+visa,pcb2,2,tail43,43,"[""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",additional
+visa,pcb2,2,tail43,42,"[""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",additional
+visa,pcb2,2,tail43,44,"[""pcb2/Data/Images/Anomaly/041.JPG"", ""pcb2/Data/Images/Anomaly/067.JPG""]",additional
+visa,pcb4,4,42,43,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG"", ""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG""]",original
+visa,pcb4,4,43,43,"[""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG"", ""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",original
+visa,pcb4,8,joint,43,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG"", ""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG"", ""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG"", ""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",original
+visa,pcb4,4,42,42,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG"", ""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG""]",original
+visa,pcb4,4,43,42,"[""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG"", ""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",original
+visa,pcb4,8,joint,42,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG"", ""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG"", ""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG"", ""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",original
+visa,pcb4,4,42,44,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG"", ""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG""]",original
+visa,pcb4,4,43,44,"[""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG"", ""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",original
+visa,pcb4,8,joint,44,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG"", ""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG"", ""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG"", ""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",original
+visa,pcb4,1,42,43,"[""pcb4/Data/Images/Anomaly/095.JPG""]",original
+visa,pcb4,1,42,42,"[""pcb4/Data/Images/Anomaly/095.JPG""]",original
+visa,pcb4,1,42,44,"[""pcb4/Data/Images/Anomaly/095.JPG""]",original
+visa,pcb4,1,43,43,"[""pcb4/Data/Images/Anomaly/006.JPG""]",original
+visa,pcb4,1,43,42,"[""pcb4/Data/Images/Anomaly/006.JPG""]",original
+visa,pcb4,1,43,44,"[""pcb4/Data/Images/Anomaly/006.JPG""]",original
+visa,pcb4,2,42,43,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG""]",original
+visa,pcb4,2,42,42,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG""]",original
+visa,pcb4,2,42,44,"[""pcb4/Data/Images/Anomaly/095.JPG"", ""pcb4/Data/Images/Anomaly/070.JPG""]",original
+visa,pcb4,2,43,43,"[""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG""]",original
+visa,pcb4,2,43,42,"[""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG""]",original
+visa,pcb4,2,43,44,"[""pcb4/Data/Images/Anomaly/006.JPG"", ""pcb4/Data/Images/Anomaly/038.JPG""]",original
+visa,pcb4,1,tail42,43,"[""pcb4/Data/Images/Anomaly/066.JPG""]",additional
+visa,pcb4,1,tail42,42,"[""pcb4/Data/Images/Anomaly/066.JPG""]",additional
+visa,pcb4,1,tail42,44,"[""pcb4/Data/Images/Anomaly/066.JPG""]",additional
+visa,pcb4,2,tail42,43,"[""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG""]",additional
+visa,pcb4,2,tail42,42,"[""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG""]",additional
+visa,pcb4,2,tail42,44,"[""pcb4/Data/Images/Anomaly/066.JPG"", ""pcb4/Data/Images/Anomaly/041.JPG""]",additional
+visa,pcb4,1,tail43,43,"[""pcb4/Data/Images/Anomaly/064.JPG""]",additional
+visa,pcb4,1,tail43,42,"[""pcb4/Data/Images/Anomaly/064.JPG""]",additional
+visa,pcb4,1,tail43,44,"[""pcb4/Data/Images/Anomaly/064.JPG""]",additional
+visa,pcb4,2,tail43,43,"[""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",additional
+visa,pcb4,2,tail43,42,"[""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",additional
+visa,pcb4,2,tail43,44,"[""pcb4/Data/Images/Anomaly/064.JPG"", ""pcb4/Data/Images/Anomaly/086.JPG""]",additional
+visa,pipe_fryum,4,42,43,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG"", ""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG""]",original
+visa,pipe_fryum,4,43,43,"[""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG"", ""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",original
+visa,pipe_fryum,8,joint,43,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG"", ""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG"", ""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG"", ""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",original
+visa,pipe_fryum,4,42,42,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG"", ""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG""]",original
+visa,pipe_fryum,4,43,42,"[""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG"", ""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",original
+visa,pipe_fryum,8,joint,42,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG"", ""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG"", ""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG"", ""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",original
+visa,pipe_fryum,4,42,44,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG"", ""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG""]",original
+visa,pipe_fryum,4,43,44,"[""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG"", ""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",original
+visa,pipe_fryum,8,joint,44,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG"", ""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG"", ""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG"", ""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",original
+visa,pipe_fryum,1,42,43,"[""pipe_fryum/Data/Images/Anomaly/081.JPG""]",original
+visa,pipe_fryum,1,42,42,"[""pipe_fryum/Data/Images/Anomaly/081.JPG""]",original
+visa,pipe_fryum,1,42,44,"[""pipe_fryum/Data/Images/Anomaly/081.JPG""]",original
+visa,pipe_fryum,1,43,43,"[""pipe_fryum/Data/Images/Anomaly/044.JPG""]",original
+visa,pipe_fryum,1,43,42,"[""pipe_fryum/Data/Images/Anomaly/044.JPG""]",original
+visa,pipe_fryum,1,43,44,"[""pipe_fryum/Data/Images/Anomaly/044.JPG""]",original
+visa,pipe_fryum,2,42,43,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG""]",original
+visa,pipe_fryum,2,42,42,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG""]",original
+visa,pipe_fryum,2,42,44,"[""pipe_fryum/Data/Images/Anomaly/081.JPG"", ""pipe_fryum/Data/Images/Anomaly/038.JPG""]",original
+visa,pipe_fryum,2,43,43,"[""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG""]",original
+visa,pipe_fryum,2,43,42,"[""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG""]",original
+visa,pipe_fryum,2,43,44,"[""pipe_fryum/Data/Images/Anomaly/044.JPG"", ""pipe_fryum/Data/Images/Anomaly/079.JPG""]",original
+visa,pipe_fryum,1,tail42,43,"[""pipe_fryum/Data/Images/Anomaly/037.JPG""]",additional
+visa,pipe_fryum,1,tail42,42,"[""pipe_fryum/Data/Images/Anomaly/037.JPG""]",additional
+visa,pipe_fryum,1,tail42,44,"[""pipe_fryum/Data/Images/Anomaly/037.JPG""]",additional
+visa,pipe_fryum,2,tail42,43,"[""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG""]",additional
+visa,pipe_fryum,2,tail42,42,"[""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG""]",additional
+visa,pipe_fryum,2,tail42,44,"[""pipe_fryum/Data/Images/Anomaly/037.JPG"", ""pipe_fryum/Data/Images/Anomaly/033.JPG""]",additional
+visa,pipe_fryum,1,tail43,43,"[""pipe_fryum/Data/Images/Anomaly/067.JPG""]",additional
+visa,pipe_fryum,1,tail43,42,"[""pipe_fryum/Data/Images/Anomaly/067.JPG""]",additional
+visa,pipe_fryum,1,tail43,44,"[""pipe_fryum/Data/Images/Anomaly/067.JPG""]",additional
+visa,pipe_fryum,2,tail43,43,"[""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",additional
+visa,pipe_fryum,2,tail43,42,"[""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",additional
+visa,pipe_fryum,2,tail43,44,"[""pipe_fryum/Data/Images/Anomaly/067.JPG"", ""pipe_fryum/Data/Images/Anomaly/058.JPG""]",additional
+btad,01,4,A,43,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp"", ""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp""]",original
+btad,01,4,B,43,"[""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp"", ""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",original
+btad,01,8,joint,43,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp"", ""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp"", ""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp"", ""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",original
+btad,01,4,A,42,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp"", ""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp""]",original
+btad,01,4,B,42,"[""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp"", ""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",original
+btad,01,8,joint,42,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp"", ""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp"", ""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp"", ""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",original
+btad,01,4,A,44,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp"", ""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp""]",original
+btad,01,4,B,44,"[""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp"", ""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",original
+btad,01,8,joint,44,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp"", ""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp"", ""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp"", ""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",original
+btad,01,1,A,43,"[""01/test/ko/0012.bmp""]",original
+btad,01,1,A,42,"[""01/test/ko/0012.bmp""]",original
+btad,01,1,A,44,"[""01/test/ko/0012.bmp""]",original
+btad,01,1,B,43,"[""01/test/ko/0024.bmp""]",original
+btad,01,1,B,42,"[""01/test/ko/0024.bmp""]",original
+btad,01,1,B,44,"[""01/test/ko/0024.bmp""]",original
+btad,01,2,A,43,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp""]",original
+btad,01,2,A,42,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp""]",original
+btad,01,2,A,44,"[""01/test/ko/0012.bmp"", ""01/test/ko/0023.bmp""]",original
+btad,01,2,B,43,"[""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp""]",original
+btad,01,2,B,42,"[""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp""]",original
+btad,01,2,B,44,"[""01/test/ko/0024.bmp"", ""01/test/ko/0018.bmp""]",original
+btad,01,1,tailA,43,"[""01/test/ko/0031.bmp""]",additional
+btad,01,1,tailA,42,"[""01/test/ko/0031.bmp""]",additional
+btad,01,1,tailA,44,"[""01/test/ko/0031.bmp""]",additional
+btad,01,2,tailA,43,"[""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp""]",additional
+btad,01,2,tailA,42,"[""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp""]",additional
+btad,01,2,tailA,44,"[""01/test/ko/0031.bmp"", ""01/test/ko/0025.bmp""]",additional
+btad,01,1,tailB,43,"[""01/test/ko/0013.bmp""]",additional
+btad,01,1,tailB,42,"[""01/test/ko/0013.bmp""]",additional
+btad,01,1,tailB,44,"[""01/test/ko/0013.bmp""]",additional
+btad,01,2,tailB,43,"[""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",additional
+btad,01,2,tailB,42,"[""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",additional
+btad,01,2,tailB,44,"[""01/test/ko/0013.bmp"", ""01/test/ko/0029.bmp""]",additional
+btad,02,4,A,43,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png"", ""02/test/ko/0096.png"", ""02/test/ko/0158.png""]",original
+btad,02,4,B,43,"[""02/test/ko/0041.png"", ""02/test/ko/0027.png"", ""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",original
+btad,02,8,joint,43,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png"", ""02/test/ko/0096.png"", ""02/test/ko/0158.png"", ""02/test/ko/0041.png"", ""02/test/ko/0027.png"", ""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",original
+btad,02,4,A,42,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png"", ""02/test/ko/0096.png"", ""02/test/ko/0158.png""]",original
+btad,02,4,B,42,"[""02/test/ko/0041.png"", ""02/test/ko/0027.png"", ""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",original
+btad,02,8,joint,42,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png"", ""02/test/ko/0096.png"", ""02/test/ko/0158.png"", ""02/test/ko/0041.png"", ""02/test/ko/0027.png"", ""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",original
+btad,02,4,A,44,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png"", ""02/test/ko/0096.png"", ""02/test/ko/0158.png""]",original
+btad,02,4,B,44,"[""02/test/ko/0041.png"", ""02/test/ko/0027.png"", ""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",original
+btad,02,8,joint,44,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png"", ""02/test/ko/0096.png"", ""02/test/ko/0158.png"", ""02/test/ko/0041.png"", ""02/test/ko/0027.png"", ""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",original
+btad,02,1,A,43,"[""02/test/ko/0143.png""]",original
+btad,02,1,A,42,"[""02/test/ko/0143.png""]",original
+btad,02,1,A,44,"[""02/test/ko/0143.png""]",original
+btad,02,1,B,43,"[""02/test/ko/0041.png""]",original
+btad,02,1,B,42,"[""02/test/ko/0041.png""]",original
+btad,02,1,B,44,"[""02/test/ko/0041.png""]",original
+btad,02,2,A,43,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png""]",original
+btad,02,2,A,42,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png""]",original
+btad,02,2,A,44,"[""02/test/ko/0143.png"", ""02/test/ko/0101.png""]",original
+btad,02,2,B,43,"[""02/test/ko/0041.png"", ""02/test/ko/0027.png""]",original
+btad,02,2,B,42,"[""02/test/ko/0041.png"", ""02/test/ko/0027.png""]",original
+btad,02,2,B,44,"[""02/test/ko/0041.png"", ""02/test/ko/0027.png""]",original
+btad,02,1,tailA,43,"[""02/test/ko/0096.png""]",additional
+btad,02,1,tailA,42,"[""02/test/ko/0096.png""]",additional
+btad,02,1,tailA,44,"[""02/test/ko/0096.png""]",additional
+btad,02,2,tailA,43,"[""02/test/ko/0096.png"", ""02/test/ko/0158.png""]",additional
+btad,02,2,tailA,42,"[""02/test/ko/0096.png"", ""02/test/ko/0158.png""]",additional
+btad,02,2,tailA,44,"[""02/test/ko/0096.png"", ""02/test/ko/0158.png""]",additional
+btad,02,1,tailB,43,"[""02/test/ko/0167.png""]",additional
+btad,02,1,tailB,42,"[""02/test/ko/0167.png""]",additional
+btad,02,1,tailB,44,"[""02/test/ko/0167.png""]",additional
+btad,02,2,tailB,43,"[""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",additional
+btad,02,2,tailB,42,"[""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",additional
+btad,02,2,tailB,44,"[""02/test/ko/0167.png"", ""02/test/ko/0141.png""]",additional
+btad,03,4,A,43,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp"", ""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp""]",original
+btad,03,4,B,43,"[""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp"", ""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",original
+btad,03,8,joint,43,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp"", ""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp"", ""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp"", ""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",original
+btad,03,4,A,42,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp"", ""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp""]",original
+btad,03,4,B,42,"[""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp"", ""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",original
+btad,03,8,joint,42,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp"", ""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp"", ""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp"", ""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",original
+btad,03,4,A,44,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp"", ""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp""]",original
+btad,03,4,B,44,"[""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp"", ""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",original
+btad,03,8,joint,44,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp"", ""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp"", ""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp"", ""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",original
+btad,03,1,A,43,"[""03/test/ko/0001.bmp""]",original
+btad,03,1,A,42,"[""03/test/ko/0001.bmp""]",original
+btad,03,1,A,44,"[""03/test/ko/0001.bmp""]",original
+btad,03,1,B,43,"[""03/test/ko/0004.bmp""]",original
+btad,03,1,B,42,"[""03/test/ko/0004.bmp""]",original
+btad,03,1,B,44,"[""03/test/ko/0004.bmp""]",original
+btad,03,2,A,43,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp""]",original
+btad,03,2,A,42,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp""]",original
+btad,03,2,A,44,"[""03/test/ko/0001.bmp"", ""03/test/ko/0007.bmp""]",original
+btad,03,2,B,43,"[""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp""]",original
+btad,03,2,B,42,"[""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp""]",original
+btad,03,2,B,44,"[""03/test/ko/0004.bmp"", ""03/test/ko/0039.bmp""]",original
+btad,03,1,tailA,43,"[""03/test/ko/0019.bmp""]",additional
+btad,03,1,tailA,42,"[""03/test/ko/0019.bmp""]",additional
+btad,03,1,tailA,44,"[""03/test/ko/0019.bmp""]",additional
+btad,03,2,tailA,43,"[""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp""]",additional
+btad,03,2,tailA,42,"[""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp""]",additional
+btad,03,2,tailA,44,"[""03/test/ko/0019.bmp"", ""03/test/ko/0018.bmp""]",additional
+btad,03,1,tailB,43,"[""03/test/ko/0013.bmp""]",additional
+btad,03,1,tailB,42,"[""03/test/ko/0013.bmp""]",additional
+btad,03,1,tailB,44,"[""03/test/ko/0013.bmp""]",additional
+btad,03,2,tailB,43,"[""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",additional
+btad,03,2,tailB,42,"[""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",additional
+btad,03,2,tailB,44,"[""03/test/ko/0013.bmp"", ""03/test/ko/0024.bmp""]",additional
+mpdd,bracket_black,4,A,43,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png"", ""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png""]",original
+mpdd,bracket_black,4,B,43,"[""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png"", ""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",original
+mpdd,bracket_black,8,joint,43,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png"", ""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png"", ""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png"", ""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",original
+mpdd,bracket_black,4,A,42,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png"", ""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png""]",original
+mpdd,bracket_black,4,B,42,"[""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png"", ""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",original
+mpdd,bracket_black,8,joint,42,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png"", ""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png"", ""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png"", ""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",original
+mpdd,bracket_black,4,A,44,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png"", ""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png""]",original
+mpdd,bracket_black,4,B,44,"[""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png"", ""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",original
+mpdd,bracket_black,8,joint,44,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png"", ""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png"", ""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png"", ""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",original
+mpdd,bracket_black,1,A,43,"[""bracket_black/test/scratches/011.png""]",original
+mpdd,bracket_black,1,A,42,"[""bracket_black/test/scratches/011.png""]",original
+mpdd,bracket_black,1,A,44,"[""bracket_black/test/scratches/011.png""]",original
+mpdd,bracket_black,1,B,43,"[""bracket_black/test/scratches/010.png""]",original
+mpdd,bracket_black,1,B,42,"[""bracket_black/test/scratches/010.png""]",original
+mpdd,bracket_black,1,B,44,"[""bracket_black/test/scratches/010.png""]",original
+mpdd,bracket_black,2,A,43,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png""]",original
+mpdd,bracket_black,2,A,42,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png""]",original
+mpdd,bracket_black,2,A,44,"[""bracket_black/test/scratches/011.png"", ""bracket_black/test/scratches/021.png""]",original
+mpdd,bracket_black,2,B,43,"[""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png""]",original
+mpdd,bracket_black,2,B,42,"[""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png""]",original
+mpdd,bracket_black,2,B,44,"[""bracket_black/test/scratches/010.png"", ""bracket_black/test/scratches/030.png""]",original
+mpdd,bracket_black,1,tailA,43,"[""bracket_black/test/scratches/015.png""]",additional
+mpdd,bracket_black,1,tailA,42,"[""bracket_black/test/scratches/015.png""]",additional
+mpdd,bracket_black,1,tailA,44,"[""bracket_black/test/scratches/015.png""]",additional
+mpdd,bracket_black,2,tailA,43,"[""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png""]",additional
+mpdd,bracket_black,2,tailA,42,"[""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png""]",additional
+mpdd,bracket_black,2,tailA,44,"[""bracket_black/test/scratches/015.png"", ""bracket_black/test/scratches/008.png""]",additional
+mpdd,bracket_black,1,tailB,43,"[""bracket_black/test/scratches/028.png""]",additional
+mpdd,bracket_black,1,tailB,42,"[""bracket_black/test/scratches/028.png""]",additional
+mpdd,bracket_black,1,tailB,44,"[""bracket_black/test/scratches/028.png""]",additional
+mpdd,bracket_black,2,tailB,43,"[""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",additional
+mpdd,bracket_black,2,tailB,42,"[""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",additional
+mpdd,bracket_black,2,tailB,44,"[""bracket_black/test/scratches/028.png"", ""bracket_black/test/scratches/005.png""]",additional
+mpdd,bracket_brown,4,A,43,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png"", ""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png""]",original
+mpdd,bracket_brown,4,B,43,"[""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png"", ""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",original
+mpdd,bracket_brown,8,joint,43,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png"", ""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png"", ""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png"", ""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",original
+mpdd,bracket_brown,4,A,42,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png"", ""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png""]",original
+mpdd,bracket_brown,4,B,42,"[""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png"", ""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",original
+mpdd,bracket_brown,8,joint,42,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png"", ""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png"", ""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png"", ""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",original
+mpdd,bracket_brown,4,A,44,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png"", ""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png""]",original
+mpdd,bracket_brown,4,B,44,"[""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png"", ""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",original
+mpdd,bracket_brown,8,joint,44,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png"", ""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png"", ""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png"", ""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",original
+mpdd,bracket_brown,1,A,43,"[""bracket_brown/test/bend_and_parts_mismatch/004.png""]",original
+mpdd,bracket_brown,1,A,42,"[""bracket_brown/test/bend_and_parts_mismatch/004.png""]",original
+mpdd,bracket_brown,1,A,44,"[""bracket_brown/test/bend_and_parts_mismatch/004.png""]",original
+mpdd,bracket_brown,1,B,43,"[""bracket_brown/test/bend_and_parts_mismatch/008.png""]",original
+mpdd,bracket_brown,1,B,42,"[""bracket_brown/test/bend_and_parts_mismatch/008.png""]",original
+mpdd,bracket_brown,1,B,44,"[""bracket_brown/test/bend_and_parts_mismatch/008.png""]",original
+mpdd,bracket_brown,2,A,43,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png""]",original
+mpdd,bracket_brown,2,A,42,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png""]",original
+mpdd,bracket_brown,2,A,44,"[""bracket_brown/test/bend_and_parts_mismatch/004.png"", ""bracket_brown/test/parts_mismatch/025.png""]",original
+mpdd,bracket_brown,2,B,43,"[""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png""]",original
+mpdd,bracket_brown,2,B,42,"[""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png""]",original
+mpdd,bracket_brown,2,B,44,"[""bracket_brown/test/bend_and_parts_mismatch/008.png"", ""bracket_brown/test/bend_and_parts_mismatch/007.png""]",original
+mpdd,bracket_brown,1,tailA,43,"[""bracket_brown/test/parts_mismatch/021.png""]",additional
+mpdd,bracket_brown,1,tailA,42,"[""bracket_brown/test/parts_mismatch/021.png""]",additional
+mpdd,bracket_brown,1,tailA,44,"[""bracket_brown/test/parts_mismatch/021.png""]",additional
+mpdd,bracket_brown,2,tailA,43,"[""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png""]",additional
+mpdd,bracket_brown,2,tailA,42,"[""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png""]",additional
+mpdd,bracket_brown,2,tailA,44,"[""bracket_brown/test/parts_mismatch/021.png"", ""bracket_brown/test/bend_and_parts_mismatch/009.png""]",additional
+mpdd,bracket_brown,1,tailB,43,"[""bracket_brown/test/parts_mismatch/005.png""]",additional
+mpdd,bracket_brown,1,tailB,42,"[""bracket_brown/test/parts_mismatch/005.png""]",additional
+mpdd,bracket_brown,1,tailB,44,"[""bracket_brown/test/parts_mismatch/005.png""]",additional
+mpdd,bracket_brown,2,tailB,43,"[""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",additional
+mpdd,bracket_brown,2,tailB,42,"[""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",additional
+mpdd,bracket_brown,2,tailB,44,"[""bracket_brown/test/parts_mismatch/005.png"", ""bracket_brown/test/parts_mismatch/033.png""]",additional
+mpdd,bracket_white,4,A,43,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png"", ""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png""]",original
+mpdd,bracket_white,4,B,43,"[""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png"", ""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",original
+mpdd,bracket_white,8,joint,43,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png"", ""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png"", ""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png"", ""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",original
+mpdd,bracket_white,4,A,42,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png"", ""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png""]",original
+mpdd,bracket_white,4,B,42,"[""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png"", ""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",original
+mpdd,bracket_white,8,joint,42,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png"", ""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png"", ""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png"", ""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",original
+mpdd,bracket_white,4,A,44,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png"", ""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png""]",original
+mpdd,bracket_white,4,B,44,"[""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png"", ""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",original
+mpdd,bracket_white,8,joint,44,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png"", ""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png"", ""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png"", ""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",original
+mpdd,bracket_white,1,A,43,"[""bracket_white/test/defective_painting/005.png""]",original
+mpdd,bracket_white,1,A,42,"[""bracket_white/test/defective_painting/005.png""]",original
+mpdd,bracket_white,1,A,44,"[""bracket_white/test/defective_painting/005.png""]",original
+mpdd,bracket_white,1,B,43,"[""bracket_white/test/scratches/009.png""]",original
+mpdd,bracket_white,1,B,42,"[""bracket_white/test/scratches/009.png""]",original
+mpdd,bracket_white,1,B,44,"[""bracket_white/test/scratches/009.png""]",original
+mpdd,bracket_white,2,A,43,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png""]",original
+mpdd,bracket_white,2,A,42,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png""]",original
+mpdd,bracket_white,2,A,44,"[""bracket_white/test/defective_painting/005.png"", ""bracket_white/test/scratches/000.png""]",original
+mpdd,bracket_white,2,B,43,"[""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png""]",original
+mpdd,bracket_white,2,B,42,"[""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png""]",original
+mpdd,bracket_white,2,B,44,"[""bracket_white/test/scratches/009.png"", ""bracket_white/test/defective_painting/001.png""]",original
+mpdd,bracket_white,1,tailA,43,"[""bracket_white/test/defective_painting/012.png""]",additional
+mpdd,bracket_white,1,tailA,42,"[""bracket_white/test/defective_painting/012.png""]",additional
+mpdd,bracket_white,1,tailA,44,"[""bracket_white/test/defective_painting/012.png""]",additional
+mpdd,bracket_white,2,tailA,43,"[""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png""]",additional
+mpdd,bracket_white,2,tailA,42,"[""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png""]",additional
+mpdd,bracket_white,2,tailA,44,"[""bracket_white/test/defective_painting/012.png"", ""bracket_white/test/scratches/014.png""]",additional
+mpdd,bracket_white,1,tailB,43,"[""bracket_white/test/scratches/012.png""]",additional
+mpdd,bracket_white,1,tailB,42,"[""bracket_white/test/scratches/012.png""]",additional
+mpdd,bracket_white,1,tailB,44,"[""bracket_white/test/scratches/012.png""]",additional
+mpdd,bracket_white,2,tailB,43,"[""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",additional
+mpdd,bracket_white,2,tailB,42,"[""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",additional
+mpdd,bracket_white,2,tailB,44,"[""bracket_white/test/scratches/012.png"", ""bracket_white/test/scratches/002.png""]",additional
+mpdd,connector,4,A,43,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png"", ""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png""]",original
+mpdd,connector,4,B,43,"[""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png"", ""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",original
+mpdd,connector,8,joint,43,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png"", ""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png"", ""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png"", ""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",original
+mpdd,connector,4,A,42,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png"", ""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png""]",original
+mpdd,connector,4,B,42,"[""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png"", ""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",original
+mpdd,connector,8,joint,42,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png"", ""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png"", ""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png"", ""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",original
+mpdd,connector,4,A,44,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png"", ""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png""]",original
+mpdd,connector,4,B,44,"[""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png"", ""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",original
+mpdd,connector,8,joint,44,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png"", ""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png"", ""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png"", ""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",original
+mpdd,connector,1,A,43,"[""connector/test/parts_mismatch/004.png""]",original
+mpdd,connector,1,A,42,"[""connector/test/parts_mismatch/004.png""]",original
+mpdd,connector,1,A,44,"[""connector/test/parts_mismatch/004.png""]",original
+mpdd,connector,1,B,43,"[""connector/test/parts_mismatch/009.png""]",original
+mpdd,connector,1,B,42,"[""connector/test/parts_mismatch/009.png""]",original
+mpdd,connector,1,B,44,"[""connector/test/parts_mismatch/009.png""]",original
+mpdd,connector,2,A,43,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png""]",original
+mpdd,connector,2,A,42,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png""]",original
+mpdd,connector,2,A,44,"[""connector/test/parts_mismatch/004.png"", ""connector/test/parts_mismatch/000.png""]",original
+mpdd,connector,2,B,43,"[""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png""]",original
+mpdd,connector,2,B,42,"[""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png""]",original
+mpdd,connector,2,B,44,"[""connector/test/parts_mismatch/009.png"", ""connector/test/parts_mismatch/010.png""]",original
+mpdd,connector,1,tailA,43,"[""connector/test/parts_mismatch/008.png""]",additional
+mpdd,connector,1,tailA,42,"[""connector/test/parts_mismatch/008.png""]",additional
+mpdd,connector,1,tailA,44,"[""connector/test/parts_mismatch/008.png""]",additional
+mpdd,connector,2,tailA,43,"[""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png""]",additional
+mpdd,connector,2,tailA,42,"[""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png""]",additional
+mpdd,connector,2,tailA,44,"[""connector/test/parts_mismatch/008.png"", ""connector/test/parts_mismatch/012.png""]",additional
+mpdd,connector,1,tailB,43,"[""connector/test/parts_mismatch/005.png""]",additional
+mpdd,connector,1,tailB,42,"[""connector/test/parts_mismatch/005.png""]",additional
+mpdd,connector,1,tailB,44,"[""connector/test/parts_mismatch/005.png""]",additional
+mpdd,connector,2,tailB,43,"[""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",additional
+mpdd,connector,2,tailB,42,"[""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",additional
+mpdd,connector,2,tailB,44,"[""connector/test/parts_mismatch/005.png"", ""connector/test/parts_mismatch/002.png""]",additional
+mpdd,metal_plate,4,A,43,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png"", ""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png""]",original
+mpdd,metal_plate,4,B,43,"[""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png"", ""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",original
+mpdd,metal_plate,8,joint,43,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png"", ""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png"", ""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png"", ""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",original
+mpdd,metal_plate,4,A,42,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png"", ""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png""]",original
+mpdd,metal_plate,4,B,42,"[""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png"", ""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",original
+mpdd,metal_plate,8,joint,42,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png"", ""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png"", ""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png"", ""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",original
+mpdd,metal_plate,4,A,44,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png"", ""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png""]",original
+mpdd,metal_plate,4,B,44,"[""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png"", ""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",original
+mpdd,metal_plate,8,joint,44,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png"", ""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png"", ""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png"", ""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",original
+mpdd,metal_plate,1,A,43,"[""metal_plate/test/major_rust/012.png""]",original
+mpdd,metal_plate,1,A,42,"[""metal_plate/test/major_rust/012.png""]",original
+mpdd,metal_plate,1,A,44,"[""metal_plate/test/major_rust/012.png""]",original
+mpdd,metal_plate,1,B,43,"[""metal_plate/test/scratches/000.png""]",original
+mpdd,metal_plate,1,B,42,"[""metal_plate/test/scratches/000.png""]",original
+mpdd,metal_plate,1,B,44,"[""metal_plate/test/scratches/000.png""]",original
+mpdd,metal_plate,2,A,43,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png""]",original
+mpdd,metal_plate,2,A,42,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png""]",original
+mpdd,metal_plate,2,A,44,"[""metal_plate/test/major_rust/012.png"", ""metal_plate/test/total_rust/018.png""]",original
+mpdd,metal_plate,2,B,43,"[""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png""]",original
+mpdd,metal_plate,2,B,42,"[""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png""]",original
+mpdd,metal_plate,2,B,44,"[""metal_plate/test/scratches/000.png"", ""metal_plate/test/total_rust/009.png""]",original
+mpdd,metal_plate,1,tailA,43,"[""metal_plate/test/scratches/028.png""]",additional
+mpdd,metal_plate,1,tailA,42,"[""metal_plate/test/scratches/028.png""]",additional
+mpdd,metal_plate,1,tailA,44,"[""metal_plate/test/scratches/028.png""]",additional
+mpdd,metal_plate,2,tailA,43,"[""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png""]",additional
+mpdd,metal_plate,2,tailA,42,"[""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png""]",additional
+mpdd,metal_plate,2,tailA,44,"[""metal_plate/test/scratches/028.png"", ""metal_plate/test/major_rust/006.png""]",additional
+mpdd,metal_plate,1,tailB,43,"[""metal_plate/test/scratches/016.png""]",additional
+mpdd,metal_plate,1,tailB,42,"[""metal_plate/test/scratches/016.png""]",additional
+mpdd,metal_plate,1,tailB,44,"[""metal_plate/test/scratches/016.png""]",additional
+mpdd,metal_plate,2,tailB,43,"[""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",additional
+mpdd,metal_plate,2,tailB,42,"[""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",additional
+mpdd,metal_plate,2,tailB,44,"[""metal_plate/test/scratches/016.png"", ""metal_plate/test/major_rust/001.png""]",additional
+mpdd,tubes,4,A,43,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png"", ""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png""]",original
+mpdd,tubes,4,B,43,"[""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png"", ""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",original
+mpdd,tubes,8,joint,43,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png"", ""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png"", ""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png"", ""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",original
+mpdd,tubes,4,A,42,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png"", ""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png""]",original
+mpdd,tubes,4,B,42,"[""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png"", ""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",original
+mpdd,tubes,8,joint,42,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png"", ""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png"", ""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png"", ""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",original
+mpdd,tubes,4,A,44,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png"", ""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png""]",original
+mpdd,tubes,4,B,44,"[""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png"", ""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",original
+mpdd,tubes,8,joint,44,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png"", ""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png"", ""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png"", ""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",original
+mpdd,tubes,1,A,43,"[""tubes/test/anomalous/047.png""]",original
+mpdd,tubes,1,A,42,"[""tubes/test/anomalous/047.png""]",original
+mpdd,tubes,1,A,44,"[""tubes/test/anomalous/047.png""]",original
+mpdd,tubes,1,B,43,"[""tubes/test/anomalous/042.png""]",original
+mpdd,tubes,1,B,42,"[""tubes/test/anomalous/042.png""]",original
+mpdd,tubes,1,B,44,"[""tubes/test/anomalous/042.png""]",original
+mpdd,tubes,2,A,43,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png""]",original
+mpdd,tubes,2,A,42,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png""]",original
+mpdd,tubes,2,A,44,"[""tubes/test/anomalous/047.png"", ""tubes/test/anomalous/033.png""]",original
+mpdd,tubes,2,B,43,"[""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png""]",original
+mpdd,tubes,2,B,42,"[""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png""]",original
+mpdd,tubes,2,B,44,"[""tubes/test/anomalous/042.png"", ""tubes/test/anomalous/004.png""]",original
+mpdd,tubes,1,tailA,43,"[""tubes/test/anomalous/031.png""]",additional
+mpdd,tubes,1,tailA,42,"[""tubes/test/anomalous/031.png""]",additional
+mpdd,tubes,1,tailA,44,"[""tubes/test/anomalous/031.png""]",additional
+mpdd,tubes,2,tailA,43,"[""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png""]",additional
+mpdd,tubes,2,tailA,42,"[""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png""]",additional
+mpdd,tubes,2,tailA,44,"[""tubes/test/anomalous/031.png"", ""tubes/test/anomalous/068.png""]",additional
+mpdd,tubes,1,tailB,43,"[""tubes/test/anomalous/061.png""]",additional
+mpdd,tubes,1,tailB,42,"[""tubes/test/anomalous/061.png""]",additional
+mpdd,tubes,1,tailB,44,"[""tubes/test/anomalous/061.png""]",additional
+mpdd,tubes,2,tailB,43,"[""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",additional
+mpdd,tubes,2,tailB,42,"[""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",additional
+mpdd,tubes,2,tailB,44,"[""tubes/test/anomalous/061.png"", ""tubes/test/anomalous/036.png""]",additional
